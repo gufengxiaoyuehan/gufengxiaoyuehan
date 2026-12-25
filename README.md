@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Logan 👋
 
-<!--
-**gufengxiaoyuehan/gufengxiaoyuehan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie builder & systems engineer focused on cross-platform native tools and AI-assisted developer workflows.
 
-Here are some ideas to get you started:
+#### What I'm Building
+- **[BleComputerLock](https://ble-computer-lock.qingzhouyou.top/en/)** — Local, zero-cloud encrypted BLE proximity auto-lock & auto-unlock suite across **macOS, Windows, iOS, and Android** (Swift, Kotlin, C# / .NET 8 WPF, WinRT & CoreBluetooth, Cloudflare Workers).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+- **Native & Systems**: Swift (macOS / iOS), Kotlin (Android), C# / .NET 8, Go, Python
+- **Infra & Web**: Cloudflare Workers & R2, BLE GATT / RSSI state machines, AI coding agents & workflows
+
+#### Connect
+- 🌐 Website: [ble-computer-lock.qingzhouyou.top/en](https://ble-computer-lock.qingzhouyou.top/en/)
+- 𝕏 Twitter / X: [@Loganw4md](https://x.com/Loganw4md)
