@@ -1,13 +1,14 @@
 ### Hi, I'm Logan 👋
 
-Indie builder & systems engineer focused on cross-platform native tools and AI-assisted developer workflows.
+Systems & infrastructure engineer building **Malphite** — a **large-scale GPU fleet operations platform and AIOps automation system** — and indie builder of cross-platform native tools.
 
-#### What I'm Building
-- **[BleComputerLock](https://ble-computer-lock.qingzhouyou.top/en/)** — Local, zero-cloud encrypted BLE proximity auto-lock & auto-unlock suite across **macOS, Windows, iOS, and Android** (Swift, Kotlin, C# / .NET 8 WPF, WinRT & CoreBluetooth, Cloudflare Workers).
+#### Focus Areas
+- **Malphite — Large-Scale GPU Fleet Ops & AIOps**: Reliability platform, automated diagnostics, fleet lifecycle orchestration, and AI-driven operations workflows for high-density GPU clusters.
+- **[BleComputerLock](https://ble-computer-lock.qingzhouyou.top/en/) — Indie Cross-Platform Product**: Local, zero-cloud encrypted BLE proximity auto-lock & auto-unlock suite across **macOS, Windows, iOS, and Android** (Swift, Kotlin, C# / .NET 8 WPF, WinRT & CoreBluetooth, Cloudflare Workers).
 
 #### Tech Stack
-- **Native & Systems**: Swift (macOS / iOS), Kotlin (Android), C# / .NET 8, Go, Python
-- **Infra & Web**: Cloudflare Workers & R2, BLE GATT / RSSI state machines, AI coding agents & workflows
+- **Infra & AIOps**: Python, Go, Kubernetes, GPU Cluster Operations, Observability & Autonomous Ops Agents
+- **Native & Edge**: Swift (macOS / iOS), Kotlin (Android), C# / .NET 8, BLE GATT/RSSI, Cloudflare Workers & R2
 
 #### Connect
 - 🌐 Website: [ble-computer-lock.qingzhouyou.top/en](https://ble-computer-lock.qingzhouyou.top/en/)
